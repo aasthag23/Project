@@ -1,0 +1,203 @@
+/* styles.css */
+
+/* Basic Reset & Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    background: #f6f6f8;
+    color: #222;
+    line-height: 1.5;
+    min-height: 100vh;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navbar */
+nav {
+    background: #222946;
+    color: #fff;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(34, 41, 70, 0.08);
+}
+nav .logo {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #fbbf24;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+nav ul li a {
+    color: #fff;
+    font-weight: 500;
+    padding: 0.35rem 0.8rem;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+nav ul li a:hover {
+    background: #393e6a;
+}
+
+/* Hero Section */
+.hero {
+    padding: 5rem 2rem 4rem 2rem;
+    text-align: center;
+    background: linear-gradient(120deg, #353b6b 80%, #fbbf24 100%);
+    color: #fff;
+}
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.1rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #f3f4fa;
+}
+.btn {
+    display: inline-block;
+    margin: 0.7rem 1rem 0 1rem;
+    padding: 0.85rem 2rem;
+    background: #fbbf24;
+    color: #222946;
+    font-weight: 600;
+    border-radius: 32px;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 12px rgba(251, 191, 36, 0.09);
+}
+.btn:hover {
+    background: #222946;
+    color: #fbbf24;
+    border: 1px solid #fbbf24;
+}
+
+/* About Section */
+.about {
+    padding: 4rem 2rem 3rem 2rem;
+    background: #fff;
+    text-align: center;
+}
+.about h2 {
+    font-size: 2rem;
+    color: #222946;
+    margin-bottom: 1rem;
+}
+.about p {
+    font-size: 1.15rem;
+    max-width: 650px;
+    margin: 0 auto;
+    color: #3c3e56;
+}
+
+/* Menu Section */
+.menu-section {
+    background: #f6f6f8;
+    padding: 3.5rem 2rem 4.5rem 2rem;
+    text-align: center;
+}
+.menu-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+    color: #222946;
+}
+
+/* Menu Cards Layout */
+.menu-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2.3rem;
+}
+
+/* Card */
+.card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(34, 41, 70, 0.07);
+    padding: 2rem 1.2rem 1.5rem 1.2rem;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(34, 41, 70, 0.07);
+    margin-bottom: 1.1rem;
+    object-fit: cover;
+    background: #e1e3ef;
+}
+.card h3 {
+    font-size: 1.18rem;
+    color: #222946;
+    margin-top: 0.2rem;
+    font-weight: 600;
+}
+.card:hover {
+    transform: translateY(-6px) scale(1.04);
+    box-shadow: 0 8px 26px rgba(34, 41, 70, 0.16);
+}
+
+/* Footer */
+footer {
+    background: #222946;
+    color: #fbbf24;
+    text-align: center;
+    font-size: 0.98rem;
+    padding: 1.2rem 2rem;
+    margin-top: 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+    .menu-cards {
+        gap: 1.2rem;
+    }
+    .card {
+        width: 180px;
+        padding: 1.5rem 0.7rem 1.2rem 0.7rem;
+    }
+}
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        padding: 1.1rem 0.4rem;
+        align-items: flex-start;
+    }
+    nav ul {
+        gap: 1.1rem;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .about h2, .menu-section h2 {
+        font-size: 1.35rem;
+    }
+    .menu-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 90vw;
+    }
+}
